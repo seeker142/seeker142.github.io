@@ -1,9 +1,9 @@
 ---
 layout: post
-title:  "TenKen Chapter 1370"
-permalink: Tenken/1370.html
+title:  "TenKen Chapter 1371"
+permalink: Tenken/1371.html
 categories: TenKen
-chapter: 1370
+chapter: 1371
 exclude: true
 translator: Seeker
 editor: 
